@@ -1,0 +1,112 @@
+
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  margin: 1px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  background-color: #d58888;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+/* Написані мою стилі*/ 
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e6e6e6;
+}
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+table {
+
+    width: 100%;
+    border-collapse: collapse;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 14px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+  
+  thead {
+    background: #f5f7fa;
+  }
+  
+  th {
+    text-align: left;
+    padding: 12px 14px;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #e5e7eb;
+    white-space: nowrap;
+  }
+  td {
+
+    border-bottom: 1px solid #e5e7eb;
+    color: #444;
+    vertical-align: middle;
+  }
+  input{
+    border-radius: 8px;
+    border: 1px solid transparent;
+    border-color: #333;
+    padding: 0.6em 1.2em;
+    margin: 1px;
+    margin-bottom: 4px;
+    font-size: 0.9em;
+    font-weight: 500;
+    font-family: inherit;
+    background-color:#e0e2e4
+  }
+  select{
+    border-radius: 8px;
+    border: 1px solid transparent;
+    border-color: #333;
+    padding: 0.6em 1.2em;
+    margin: 1px;
+    font-size: 1em;
+    font-weight: 500;
+    font-family: inherit;
+    background-color:#e0e2e4
+  }
+  .changeB{
+    background-color: rgb(66, 204, 66);
+    margin: 2px;
+  }
